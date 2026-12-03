@@ -78,7 +78,3 @@ brew install --cask neotiler
 </p>
 
 </details>
-
-<p align="right">
-  <a href="https://getneotiler.com">👉 Try NeoTiler for macOS</a>
-</p>
